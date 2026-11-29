@@ -1,0 +1,16 @@
+Алерт 550, уровень 7 — Integrity checksum changed.
+Агент: juice-shop (001)
+Время: 2026-11-27T12:24:44.466Z (15:24:44.466 МСК)
+Источник: syscheck
+
+File '/opt/wazuh-fim-lab/check.txt' modified
+Mode: realtime
+Changed attributes: size,mtime,md5,sha1,sha256
+Size changed from '26' to '58'
+Old modification time was: '1795780706', now it is '1795782284'
+Old md5sum was: 'afb022b357988f0ccc16c16a4b85bd54'
+New md5sum is : '62b3300664c8109dc20af035e5ce0293'
+Old sha1sum was: 'd59c1152f9bca445846e010b7002cdfce6596937'
+New sha1sum is : '39b93c29da818878ebea417a81be6173f0ba6364'
+Old sha256sum was: 'ce57cb046e9c924347007965c7d0cc38fd3b1436c7302d93a25d5b1b69728ab1'
+New sha256sum is : 'f3a7fec94096a87f7a0fd1ecc9573b928ff9a7143339abaae6769e23d598541c'

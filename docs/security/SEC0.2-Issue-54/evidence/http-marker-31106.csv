@@ -1,0 +1,2 @@
+timestamp,agent.name,rule.description,rule.level,rule.id
+"Nov 27, 2026 @ 15:27:35.605",juice-shop,A web attack returned code 200 (success).,6,31106
